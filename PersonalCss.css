@@ -1,0 +1,181 @@
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif; /*font*/
+    margin: 0; /*margin */
+    padding: 20px; /*a space inside the box*/
+    background-image:url(neon2.jpg);/*background image*/
+}
+
+.AboutMe {
+    text-align: justify; /*justifies text in the about me*/
+    color: rgb(224, 64, 189); /*the color of fonts*/
+}
+.img{
+    height: 20px;/*the height of the image*/
+    width: 100;/*the width of the image*/
+}
+
+.message{
+    color: rgb(224, 64, 189);/*fonts color*/
+}
+.nav-container {
+    display: flex; /*lines the items neat*/
+    justify-content: center;/*center the contents*/
+    margin-bottom: 30px;/*margin*/
+}
+
+.nav-link {
+    text-decoration: none;/*this removes the line in the nav-links*/
+    color: #074994; /*the display font color*/
+    font-size: 18px;/*font size*/
+    transition: all 0.3s ease;/*transition*/
+    position: relative;
+    padding: 5px 0; /*a space inside the box*/
+    margin-right: 50px; /*margin*/
+    
+}
+
+.nav-link:hover { /*this changes the color of font when the cursor hits it*/
+    color: rgb(224, 64, 189); /*font color*/
+}
+
+.nav-link:after {/*more design for the nav-links*/
+    content: '';/*inspired in the tiktok CSS tutorial*/
+    position: absolute;/*inspired in the tiktok CSS tutorial*/
+    width: 0;/*inspired in the tiktok CSS tutorial*/
+    height: 2px;/*inspired in the tiktok CSS tutorial*/
+    bottom: 0;/*inspired in the tiktok CSS tutorial*/
+    left: 0;/*inspired in the tiktok CSS tutorial*/
+    background-color: rgb(224, 64, 189);/*inspired in the tiktok CSS tutorial*/
+    transition: width 0.3s ease;/*inspired in the tiktok CSS tutorial*/
+}
+
+.nav-link:hover:after {/*inspired in the tiktok CSS tutorial*/
+    width: 100%;/*inspired in the tiktok CSS tutorial*/
+}
+
+.main-content { /*the main contents margin*/
+    max-width: 900px;/*width*/
+    margin: 0 auto;/*margin*/
+    padding: 20px;/*padding, the space inside the box*/
+}
+
+h1 {
+    color: rgb(224, 64, 189);/*the font color of h1*/
+    text-align: center;/*this centers the text*/
+    font-size: 4rem;/*font size*/
+    margin-bottom: 30px;/*margins the bottom*/
+}
+h2{
+    color: rgb(224, 64, 189);/*font color of h2*/
+}
+
+.info-box {
+    padding: 30px;/*padding, the space inside the box*/
+    border-radius: 10px;/*this is for the picture that it changes the shape*/
+    margin-bottom: 30px;/*margins the bottom*/
+    box-shadow: 0 10px 30px -15px rgba(2, 12, 27, 0.7);
+}
+
+.profile-imagebro {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    border: 3px solid rgb(224, 64, 189);
+    object-fit: cover; /*this stretches my picture into perfect so it won't look odd or pulled back*/
+}
+ .profile-text{
+    margin-left: 20px;/*margins the profile text*/
+ }
+
+textarea {
+    width: 100%;/*width*/
+    height: 100px;/*height*/
+    margin: 10px 0;/*margins*/
+    padding: 10px;/*padding, the space inside the box*/
+    background-color: #f3b4f3;/*backgroung color of the message box*/
+    border: 1px solid rgba(71, 78, 102, 0.2);/*the message's border color*/
+    border-radius: 5px;/*this is for the picture that it changes the shape*/
+    resize: vertical;
+}
+
+input[type="submit"] {
+    background-color: transparent;
+    color: rgb(224, 64, 189);/*font color of h2*/
+    border: 1px solid rgb(0, 0, 0, 0.);
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 16px;
+}
+
+input[type="submit"]:hover { /*Inspired on the tiktok CSS tutorial, it hovers the button*/
+    background-color: rgba(182, 19, 160, 0.2); 
+}
+
+.download-burron {
+    display: block;
+    margin: 20px auto;
+    background-color: 1px solid rgb(0, 0, 0, 0.2);
+    color: rgb(224, 64, 189);/*font color of h2*/
+    border: 1px solid rgb(0, 0, 0, 0.2);
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 16px;
+}
+
+.download-burron:hover {
+    background-color: rgba(4, 3, 83, 0.2); /*Inspired on the tiktok CSS tutorial, it hovers the button*/
+
+padding: 2%;
+}
+
+.divider {
+    text-align: center;
+    color: #9599bd;/*font color of h2*/
+    margin: 20px 0;
+}
+
+.box {
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    border: 1px solid rgba(204, 214, 246, 0.2);
+    box-shadow: 0 10px 30px -15px rgba(2, 12, 27, 0.7);
+}
+
+.Games{
+    height: 300px;
+    width: 250px;
+    margin-right: 5%;
+    margin-top: 5%;
+    margin-left: 5%;
+    border-radius: 8%;
+}
+
+.aboutbox{
+    color: rgb(122, 15, 99);/*font color of h2*/
+}
+
+.about{
+    color: rgb(224, 64, 189);/*font color of h2*/
+}
+.skills{
+    color: rgb(224, 64, 189) ;/*font color of h2*/
+}
+
+.skill{
+      color: rgb(122, 15, 99) ;/*font color of h2*/
+}
+
+.projectbox{
+  color: rgb(122, 15, 99) ;/*font color of h2*/
+}
+
+.project1{
+     color: rgb(224, 64, 189) ;/*font color of h2*/
+}

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Card</title>
+</head>
+
+<body background="neon4.jpg">
+    
+    <a href="mainscreen.html" class="nav-link">Home</a>  
+
+    <center>
+    <h1 align="center">CONTACT FORM</h1>
+    <h1> ────────────────────୨ৎ─────────────────────</h1>
+    </center>
+    <br>
+    <form id="contactform" align="center">
+        <label for="name">Name</label><br>
+        <input type="text" id="name" name="name"> <br>
+<br>
+        <label for="email">Email</label><br>
+        <input type="text" id="email" name="email"> <br>
+<br>
+        <label for="message">Message</label><br>
+        <textarea id="message" name="message"></textarea>
+        <br>  
+<br>
+        <button type="submit">Submit</button><br>
+    </form>
+  <br>
+    <center>
+    <hr>
+    <p>&copy; 2025 My Website. All rights reserved.</p>
+    <p>Privacy Policy | Terms & Conditions</p>
+ </center> 
+
+    <script>
+        function validateForm() {
+       var form = document.getElementById("contactform");
+        var name = form.name.value.trim();
+       var email = form.email.value.trim();
+         var message = form.message.value.trim();
+         var isValid = true;
+
+           if (name == "") {
+                alert("Enter your name bro");
+                isValid = false;
+            }
+
+          if (email == "") { /*I use only the easiest and what I mostly do on Java and C++ the ==*/
+                alert("Enter your email bro");
+                isValid = false;
+            } else if (email.indexOf("@") == -1) {
+                alert("Bro email need a @!");
+                isValid = false;
+            }
+
+            if (message == "") {
+                alert("Enter your message lil bro");
+                isValid = false;
+            }
+
+            if (isValid) {
+                alert("Form submitted successfully!");
+            }
+            /*var, let, and const elements of js that I use to make the form functional, it receives and sends a respond = taught by Bro Code YouTube*/
+            return isValid;
+        }
+
+            var form = document.getElementById("contactform");
+        form.onsubmit = function(event) {
+            if (!validateForm()) {
+                event.preventDefault();
+            }
+        };
+    </script>
+</body>
+</html>

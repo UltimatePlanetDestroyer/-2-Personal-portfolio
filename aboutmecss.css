@@ -1,0 +1,45 @@
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin: 20px;
+    background-image: url('neoncity.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.section-title {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: #fff;
+    text-shadow: 1px 1px 3px black;
+    margin-top: 40px;
+}
+
+.box {
+    width: 500px;
+    height: 200px;
+    border: 2px solid rgb(41, 5, 30);
+    padding: 10px;
+    box-sizing: border-box;
+    margin-top: 10px;
+    font-family: cursive;
+    color: rgb(61, 0, 0);
+    background-size: cover;
+    background-position: center;
+}
+
+#about-box {
+    background-image: url("bg3.jpg");
+    float: left;
+    margin-right: 40px;
+}
+
+#skills-box {
+    background-image: url("bg2.jpg");
+    float: right;
+    margin-left: 40px;
+}
+
+#projects-box {
+    background-image: url("bg3.jpg");
+    clear: both;
+    margin-top: 40px;
+}
